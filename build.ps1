@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 $site      = $PSScriptRoot
 $portfolio = 'D:\eyad-portfolio'
 $projects  = 'D:\Personal Projects'
-$base      = 'https://eyadaldeek010.github.io'
+$base      = 'https://eyad64-web.github.io'
 $utf8      = New-Object System.Text.UTF8Encoding($false)
 
 # Clean everything except git data and this script
@@ -40,7 +40,7 @@ Get-ChildItem $tmp -File | Where-Object { $_.Extension -in '.html', '.css', '.js
   Copy-Item -Destination "$site\signal-pos"
 Remove-Item $tmp -Recurse -Force
 
-# 4. Point links at this site
+# 4. Point links at this site (portfolio's project links included)
 function Set-Text($path, $pairs) {
   $c = [IO.File]::ReadAllText($path, $utf8)
   foreach ($k in $pairs.Keys) { $c = $c.Replace($k, $pairs[$k]) }
@@ -48,6 +48,10 @@ function Set-Text($path, $pairs) {
 }
 $portfolioUrls = @{ 'https://eyad-portfolio-two.vercel.app' = $base }
 foreach ($f in 'index.html', 'request.html', 'robots.txt', 'sitemap.xml') { Set-Text "$site\$f" $portfolioUrls }
+Set-Text "$site\assets\data\projects.json" @{
+  'https://eyad-personal-projects.vercel.app/' = "$base/projects/"
+  'https://signal-pos-six.vercel.app/'         = "$base/signal-pos/"
+}
 Set-Text "$site\projects\index.html" @{
   'https://eyad-portfolio-iota.vercel.app/' = "$base/"
   'href="https://studentforum.wuaze.com/" target="_blank" rel="noopener"' = 'href="#" aria-disabled="true"'
