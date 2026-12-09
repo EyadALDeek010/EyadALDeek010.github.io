@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start a project — Eyad Al-Deek</title>
+  <meta name="description" content="Send a project inquiry to Eyad Al-Deek: websites, online stores, consulting and hosting.">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://eyadaldeek010.github.io/request">
+  <meta property="og:title" content="Start a project — Eyad Al-Deek">
+  <meta property="og:image" content="https://eyadaldeek010.github.io/assets/img/og.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/common.js" defer></script>
+  <script src="/assets/js/request.js" defer></script>
+</head>
+<body data-title-key="title.request">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Eyad Al-Deek — home">
+        <span class="brand-mark" aria-hidden="true">EA</span>
+        <span class="brand-name" data-i18n="portrait.name">Eyad Al-Deek</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="/#about" data-i18n="nav.about">About</a>
+        <a href="/#work" data-i18n="nav.work">Work</a>
+        <a href="/#services" data-i18n="nav.services">Services</a>
+        <a href="/#process" data-i18n="nav.process">Process</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="lang-btn" type="button" lang="ar" data-i18n="lang">العربية</button>
+        <button class="icon-btn" id="theme-btn" type="button" data-i18n-attr="aria-label:theme" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-controls="nav" aria-expanded="false" data-i18n-attr="aria-label:menu" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-head">
+      <span class="eyebrow" data-i18n="req.eyebrow">Project inquiry</span>
+      <h1 data-i18n="req.title">Tell me about your project.</h1>
+      <p data-i18n="req.lead">A few details help me give you an accurate plan and quote. Required fields are marked; everything else is optional.</p>
+    </div>
+
+    <div class="container form-wrap">
+      <div class="panel">
+        <form id="inquiry" novalidate autocomplete="on">
+          <fieldset>
+            <legend data-i18n="req.service">What do you need?</legend>
+            <div class="choices" id="service-group">
+              <div class="choice"><input type="radio" name="service" id="s-website" value="website" required><label for="s-website"><b data-i18n="opt.website">Website / app</b><span data-i18n="opt.website.s">Web or Flutter mobile app</span></label></div>
+              <div class="choice"><input type="radio" name="service" id="s-store" value="store"><label for="s-store"><b data-i18n="opt.store">Online store</b><span data-i18n="opt.store.s">Sell products online</span></label></div>
+              <div class="choice"><input type="radio" name="service" id="s-consulting" value="consulting"><label for="s-consulting"><b data-i18n="opt.consulting">Consulting</b><span data-i18n="opt.consulting.s">Advice or review</span></label></div>
+              <div class="choice"><input type="radio" name="service" id="s-hosting" value="hosting"><label for="s-hosting"><b data-i18n="opt.hosting">Hosting &amp; care</b><span data-i18n="opt.hosting.s">Deploy or maintain</span></label></div>
+              <div class="choice"><input type="radio" name="service" id="s-other" value="other"><label for="s-other"><b data-i18n="opt.other">Something else</b><span data-i18n="opt.other.s">Let’s talk</span></label></div>
+            </div>
+            <p class="err" id="err-service" role="alert"></p>
+          </fieldset>
+
+          <fieldset>
+            <legend data-i18n="req.about">About you</legend>
+            <div class="row">
+              <div class="field">
+                <label for="full_name"><span data-i18n="f.name">Full name</span> *</label>
+                <input id="full_name" name="full_name" type="text" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="err-full_name">
+                <span class="err" id="err-full_name" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="email"><span data-i18n="f.email">Email</span> *</label>
+                <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" dir="ltr" aria-describedby="err-email">
+                <span class="err" id="err-email" role="alert"></span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="phone"><span data-i18n="f.phone">Phone / WhatsApp</span> <span class="opt" data-i18n="f.optional">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20" dir="ltr" placeholder="+962 7X XXX XXXX" aria-describedby="err-phone">
+                <span class="err" id="err-phone" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="country"><span data-i18n="f.country">Country</span> <span class="opt" data-i18n="f.optional">(optional)</span></label>
+                <input id="country" name="country" type="text" autocomplete="country-name" maxlength="60">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-i18n="req.project">About the project</legend>
+            <div class="field">
+              <label for="project_name"><span data-i18n="f.pname">Project or business name</span> <span class="opt" data-i18n="f.optional">(optional)</span></label>
+              <input id="project_name" name="project_name" type="text" maxlength="120">
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="budget"><span data-i18n="f.budget">Estimated budget (USD)</span> <span class="opt" data-i18n="f.optional">(optional)</span></label>
+                <select id="budget" name="budget">
+                  <option value="" data-i18n="f.select">Select…</option>
+                  <option value="lt-300" data-i18n="b.lt-300">Under $300</option>
+                  <option value="300-1000" data-i18n="b.300-1000">$300 – $1,000</option>
+                  <option value="1000-3000" data-i18n="b.1000-3000">$1,000 – $3,000</option>
+                  <option value="gt-3000" data-i18n="b.gt-3000">Over $3,000</option>
+                  <option value="unsure" data-i18n="b.unsure">Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="timeline"><span data-i18n="f.timeline">Timeline</span> <span class="opt" data-i18n="f.optional">(optional)</span></label>
+                <select id="timeline" name="timeline">
+                  <option value="" data-i18n="f.select">Select…</option>
+                  <option value="asap" data-i18n="t.asap">As soon as possible</option>
+                  <option value="1-month" data-i18n="t.1-month">Within a month</option>
+                  <option value="1-3-months" data-i18n="t.1-3-months">1 – 3 months</option>
+                  <option value="flexible" data-i18n="t.flexible">Flexible</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message"><span data-i18n="f.message">Project details</span> *</label>
+              <textarea id="message" name="message" required minlength="10" maxlength="4000" data-i18n-attr="placeholder:f.message.ph" placeholder="What are you building, who is it for, and what should it do?" aria-describedby="err-message"></textarea>
+              <span class="err" id="err-message" role="alert"></span>
+            </div>
+          </fieldset>
+
+          <!-- Honeypot: hidden from people, filled by bots -->
+          <div class="hp" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <label class="consent"><input type="checkbox" id="consent" name="consent" required><span data-i18n="f.consent">I agree that my details are used only to reply to this inquiry.</span></label>
+          <p class="err" id="err-consent" role="alert"></p>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" id="submit-btn"><span data-i18n="f.submit">Send inquiry</span></button>
+          </div>
+          <div class="alert error" id="form-error" role="alert" hidden></div>
+        </form>
+
+        <div class="success" id="success" hidden tabindex="-1">
+          <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h2 data-i18n="ok.title">Thank you — inquiry received.</h2>
+          <p data-i18n="ok.text">I’ll review your details and reply by email within one business day.</p>
+          <a class="btn btn-ghost" href="/" data-i18n="ok.home">Back to home</a>
+        </div>
+      </div>
+
+      <aside class="aside">
+        <h3 data-i18n="aside.title">What happens next</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="aside.1">I read your brief and reply within 1 business day.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="aside.2">A short call or chat to clarify the details.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="aside.3">You receive a written scope, timeline and quote.</span></li>
+        </ul>
+        <h3 data-i18n="aside.direct">Prefer to talk directly?</h3>
+        <a class="contact-line" href="https://wa.me/962795021484" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+          <span dir="ltr">+962 79 502 1484</span>
+        </a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <small>© <span data-year>2026</span> <span data-i18n="portrait.name">Eyad Al-Deek</span>. <span data-i18n="footer.rights">All rights reserved.</span></small>
+      <a class="btn btn-ghost btn-sm" href="/" data-i18n="ok.home">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>

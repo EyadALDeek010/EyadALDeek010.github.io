@@ -1,0 +1,30 @@
+:root { --accent: #0f766e; }
+.stats { margin-bottom: 20px; }
+.bad-txt { color: var(--bad); }
+.board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; margin-bottom: 20px; }
+@media (max-width: 900px) { .board { grid-template-columns: 1fr; } }
+.col { background: var(--sunk); border: 1px solid var(--line); border-radius: 16px; padding: 12px; min-height: 180px; transition: border-color .15s, background .15s; }
+.col.over { border-color: var(--accent); background: var(--accent-soft); }
+.col-head { display: flex; align-items: center; justify-content: space-between; padding: 4px 6px 12px; }
+.col-head h2 { margin: 0; font-size: 15px; }
+.col-body { display: grid; gap: 10px; }
+.col-empty { text-align: center; color: var(--ink-3); font-size: 13px; padding: 22px 0; margin: 0; border: 1px dashed var(--line-2); border-radius: 12px; }
+.task { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--line-2); border-radius: 12px; padding: 12px; display: grid; gap: 8px; cursor: grab; }
+.task.dragging { opacity: .5; }
+.task.prio-high { border-left-color: var(--bad); } .task.prio-medium { border-left-color: var(--warn); } .task.prio-low { border-left-color: var(--ok); }
+.col-done .task h3 { text-decoration: line-through; color: var(--ink-3); }
+.task h3 { margin: 0; font-size: 14px; line-height: 1.4; }
+.task-top, .task-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.task .badge svg { width: 13px; height: 13px; }
+.prio { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.p-high { color: var(--bad); } .p-medium { color: var(--warn); } .p-low { color: var(--ok); }
+.task-actions { display: flex; gap: 2px; }
+.icon-btn.sm { width: 30px; height: 30px; border-color: transparent; background: transparent; }
+.icon-btn.sm:hover { background: var(--sunk); }
+.icon-btn.sm svg { width: 15px; height: 15px; }
+.icon-btn[disabled] { opacity: .3; cursor: default; }
+.flip svg { transform: scaleX(-1); }
+.progress-card { display: grid; gap: 14px; }
+.progress-card h2 { margin: 0; }
+.prow { display: grid; gap: 6px; }
+.prow-top { display: flex; justify-content: space-between; }

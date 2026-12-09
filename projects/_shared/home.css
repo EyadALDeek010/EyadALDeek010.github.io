@@ -1,0 +1,13 @@
+.logo-mark { font-size: 13px; font-weight: 800; }
+.hero { padding: 24px 0 28px; max-width: 720px; }
+.hero h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 40px); letter-spacing: -.03em; line-height: 1.1; }
+.hero p { margin: 0; color: var(--ink-2); font-size: 17px; }
+.proj { display: flex; flex-direction: column; overflow: hidden; color: var(--ink); transition: transform .15s, box-shadow .15s, border-color .15s; }
+.proj:hover { text-decoration: none; transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--line-2); }
+.proj img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); background: var(--sunk); }
+.proj-body { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.proj-body h2 { margin: 0; font-size: 17px; }
+.proj-body p { margin: 0; color: var(--ink-2); font-size: 14px; }
+.num { font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; color: var(--accent); }
+.stack { margin-top: auto; padding-top: 8px; font-size: 12px; font-weight: 700; color: var(--ink-3); }
+.featured { border-color: color-mix(in srgb, var(--accent) 40%, transparent); }

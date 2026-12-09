@@ -1,0 +1,15 @@
+:root { --accent: #0369a1; }
+.stats { margin-bottom: 18px; }
+.toolbar .select.cat { width: auto; min-width: 170px; }
+.check { display: inline-flex; gap: 6px; align-items: center; font-weight: 650; color: var(--ink-2); }
+.item { padding: 16px; display: flex; flex-direction: column; gap: 6px; border-top: 4px solid var(--line-2); }
+.item.lost { border-top-color: var(--bad); } .item.found { border-top-color: var(--ok); }
+.item.returned { opacity: .65; }
+.item-top { display: flex; gap: 6px; flex-wrap: wrap; }
+.item h3 { margin: 4px 0 0; font-size: 16px; }
+.item p { margin: 0; }
+.desc { font-size: 14px; color: var(--ink-2); }
+.badge svg { width: 13px; height: 13px; }
+.match { display: grid; gap: 2px; font-size: 13px; background: var(--warn-soft); color: var(--warn); padding: 8px 10px; border-radius: 10px; }
+.item-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: auto; padding-top: 10px; flex-wrap: wrap; }
+.acts { display: flex; gap: 6px; align-items: center; }

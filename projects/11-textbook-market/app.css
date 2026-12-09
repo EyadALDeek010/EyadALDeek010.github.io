@@ -1,0 +1,23 @@
+:root { --accent: #047857; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 18px; overflow-x: auto; }
+.tab { border: 0; background: none; padding: 10px 14px; font-weight: 700; font-size: 14px; color: var(--ink-3); border-bottom: 2px solid transparent; margin-bottom: -1px; cursor: pointer; white-space: nowrap; }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.select.narrow { width: auto; min-width: 150px; }
+.price-range { display: inline-flex; align-items: center; gap: 10px; font-weight: 650; color: var(--ink-2); }
+.price-range input { accent-color: var(--accent); width: 120px; }
+.book { overflow: hidden; display: flex; flex-direction: column; }
+.cover { position: relative; height: 120px; padding: 14px; display: flex; flex-direction: column; justify-content: flex-end; color: #fff; background: linear-gradient(135deg, #047857, #064e3b); }
+.book:nth-child(3n+2) .cover { background: linear-gradient(135deg, #1d4ed8, #1e3a8a); }
+.book:nth-child(3n) .cover { background: linear-gradient(135deg, #b45309, #78350f); }
+.cover b { font-size: 14px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.cc { position: absolute; top: 12px; left: 14px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; background: rgba(255,255,255,.18); padding: 2px 8px; border-radius: 6px; }
+.book-body { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.book-body h3 { margin: 0; font-size: 15px; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.price { font-size: 20px; font-weight: 800; color: var(--accent); }
+.heart.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.cond.c0 { background: var(--ok-soft); color: var(--ok); border-color: transparent; } .cond.c1 { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.cond.c2 { background: var(--warn-soft); color: var(--warn); border-color: transparent; } .cond.c3 { background: var(--bad-soft); color: var(--bad); border-color: transparent; }
+.notes { margin: 0; color: var(--ink-2); }
+.foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: auto; padding-top: 8px; flex-wrap: wrap; }

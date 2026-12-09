@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Signal POS — Eyad Al-Deek</title>
+  <meta name="description" content="A full point-of-sale system for a mobile phone shop: register, IMEI-tracked inventory, purchasing, repairs, cash shifts and live reports.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230e7490'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="kit.css">
+  <link rel="stylesheet" href="app.css">
+  <script src="kit.js" defer></script>
+  <script src="pos-i18n.js" defer></script>
+  <script src="pos-core.js" defer></script>
+  <script src="pos-ui.js" defer></script>
+  <script src="pos-cloud.js" defer></script>
+  <script src="pos-register.js" defer></script>
+  <script src="pos-views.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="appbar">
+    <div class="appbar-in">
+      <a class="logo" href="./">
+        <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5h8a1.5 1.5 0 0 1 1.5 1.5v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5zM11 18.5h2"/></svg></span>
+        <span>Signal POS</span>
+      </a>
+      <span class="spacer"></span>
+      <button class="btn btn-ghost btn-sm" type="button" id="reset-demo" title="Restore the sample data">Reset demo</button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" stroke-linejoin="round"/></svg></button>
+    </div>
+  </header>
+  <main class="container" id="app" aria-live="polite">
+    <noscript><p class="empty">This app needs JavaScript enabled.</p></noscript>
+  </main>
+  <footer class="foot">Signal POS · Designed &amp; built by <a href="https://eyad-portfolio-iota.vercel.app/" target="_blank" rel="noopener">Eyad Al-Deek</a> · Data is saved only in this browser.</footer>
+</body>
+</html>

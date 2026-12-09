@@ -1,0 +1,30 @@
+:root { --accent: #15803d; }
+.stats { margin-bottom: 18px; }
+.bad-txt { color: var(--bad); } .warn-txt { color: var(--warn); }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 18px; overflow-x: auto; }
+.tab { border: 0; background: none; padding: 10px 14px; font-weight: 700; font-size: 14px; color: var(--ink-3); border-bottom: 2px solid transparent; margin-bottom: -1px; cursor: pointer; white-space: nowrap; }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.roll { margin-bottom: 18px; border-color: var(--accent); }
+.roll-head, .roll-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 16px 18px; }
+.roll-head { border-bottom: 1px solid var(--line); }
+.roll-head h2 { margin: 0; }
+.roll-head p { margin: 2px 0 0; }
+.roll-foot { border-top: 1px solid var(--line); }
+.roll-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.seg3 { display: inline-flex; border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden; }
+.seg3 button { border: 0; background: var(--surface); padding: 7px 12px; font-size: 13px; font-weight: 700; color: var(--ink-3); cursor: pointer; border-right: 1px solid var(--line); }
+.seg3 button:last-child { border-right: 0; }
+.seg3 .m-p[aria-checked="true"] { background: var(--ok); color: #fff; }
+.seg3 .m-l[aria-checked="true"] { background: var(--warn); color: #fff; }
+.seg3 .m-a[aria-checked="true"] { background: var(--bad); color: #fff; }
+.table-wrap { overflow-x: auto; margin-bottom: 18px; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+.table th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.table td { padding: 10px 16px; border-bottom: 1px solid var(--line); }
+.table tr:last-child td { border-bottom: 0; }
+.meter { display: grid; grid-template-columns: 110px auto; gap: 10px; align-items: center; }
+.p-ok > span { background: var(--ok); } .p-warn > span { background: var(--warn); } .p-bad > span { background: var(--bad); }
+.history h2 { margin-bottom: 10px; }
+.hist { display: grid; gap: 8px; }
+.hrow { display: grid; grid-template-columns: 1fr auto auto; gap: 14px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.hrow:last-child { border-bottom: 0; }

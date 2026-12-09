@@ -1,0 +1,196 @@
+[
+ {
+  "slug": "student-forum",
+  "title": "Student Forum",
+  "title_ar": "منتدى الطلاب",
+  "summary": "Community platform for software-engineering students: accounts, discussion boards and course-focused threads.",
+  "summary_ar": "منصة مجتمعية لطلاب هندسة البرمجيات: حسابات، ونقاشات، ومواضيع خاصة بالمواد.",
+  "category": "web-app",
+  "tech": [
+   "PHP",
+   "MySQL",
+   "JavaScript",
+   "HTML/CSS"
+  ],
+  "live_url": null,
+  "image_path": "/assets/projects/student-forum.webp",
+  "featured": true
+ },
+ {
+  "slug": "signal-pos",
+  "title": "Signal POS",
+  "title_ar": "نظام نقاط البيع Signal",
+  "summary": "Complete point-of-sale system for a mobile phone shop: register with IMEI tracking, split payments and trade-ins, inventory and stock counts, purchasing with smart reorder, repairs, cash shifts, loyalty and live reports.",
+  "summary_ar": "نظام نقاط بيع متكامل لمحل هواتف: شاشة بيع مع تتبّع IMEI، ودفع مجزّأ واستبدال الأجهزة، وإدارة المخزون والجرد، والمشتريات مع اقتراح إعادة الطلب، والصيانة، وورديات الصندوق، ونقاط الولاء، وتقارير مباشرة.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "SVG charts",
+   "localStorage",
+   "HTML/CSS"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/signal-pos/",
+  "image_path": "/assets/projects/signal-pos.webp",
+  "featured": true
+ },
+ {
+  "slug": "course-hub",
+  "title": "Course Hub",
+  "title_ar": "مركز المساقات",
+  "summary": "Course registration with a live weekly timetable, automatic time-clash detection and an 18 credit-hour limit.",
+  "summary_ar": "تسجيل المساقات مع جدول أسبوعي مباشر، وكشف تلقائي لتعارض الأوقات، وحد أقصى 18 ساعة معتمدة.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/02-course-hub/",
+  "image_path": "/assets/projects/course-hub.webp",
+  "featured": true
+ },
+ {
+  "slug": "study-planner",
+  "title": "Study Planner",
+  "title_ar": "مخطط الدراسة",
+  "summary": "Kanban study board with drag and drop, deadlines, priorities and progress per course.",
+  "summary_ar": "لوحة دراسة بنمط كانبان مع السحب والإفلات، والمواعيد النهائية، والأولويات، وتقدّم كل مساق.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "Drag & Drop API",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/03-study-planner/",
+  "image_path": "/assets/projects/study-planner.webp",
+  "featured": true
+ },
+ {
+  "slug": "campus-library",
+  "title": "Campus Library",
+  "title_ar": "مكتبة الحرم الجامعي",
+  "summary": "Library desk: book catalogue, 14-day loans, returns and automatic overdue fines.",
+  "summary_ar": "نظام مكتبة: فهرس الكتب، إعارة لمدة 14 يوماً، الإرجاع، وغرامات التأخير التلقائية.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/04-campus-library/",
+  "image_path": "/assets/projects/campus-library.webp",
+  "featured": false
+ },
+ {
+  "slug": "campus-events",
+  "title": "Campus Events",
+  "title_ar": "فعاليات الجامعة",
+  "summary": "University events board with categories, RSVP, seat capacity and live countdowns.",
+  "summary_ar": "لوحة فعاليات جامعية مع التصنيفات، وتأكيد الحضور، وعدد المقاعد، وعدّ تنازلي مباشر.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/05-campus-events/",
+  "image_path": "/assets/projects/campus-events.webp",
+  "featured": false
+ },
+ {
+  "slug": "gpa-calculator",
+  "title": "GPA Calculator",
+  "title_ar": "حاسبة المعدل",
+  "summary": "Semester and cumulative GPA on a 4.0 scale, academic standing and a target-GPA planner.",
+  "summary_ar": "حساب المعدل الفصلي والتراكمي على مقياس 4.0، مع التقدير الأكاديمي ومخطط للمعدل المستهدف.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/06-gpa-calculator/",
+  "image_path": "/assets/projects/gpa-calculator.webp",
+  "featured": false
+ },
+ {
+  "slug": "qa-board",
+  "title": "Q&A Board",
+  "title_ar": "منصة الأسئلة والأجوبة",
+  "summary": "Student question-and-answer board with tags, voting and accepted answers.",
+  "summary_ar": "منصة أسئلة وأجوبة للطلاب مع الوسوم، والتصويت، واعتماد الإجابة الأفضل.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/07-qa-board/",
+  "image_path": "/assets/projects/qa-board.webp",
+  "featured": false
+ },
+ {
+  "slug": "attendance-tracker",
+  "title": "Attendance Tracker",
+  "title_ar": "متتبّع الحضور",
+  "summary": "Lecture roll call with the 15% absence rule, automatic warnings and CSV export.",
+  "summary_ar": "تسجيل حضور المحاضرات مع قاعدة الغياب 15%، وإنذارات تلقائية، وتصدير CSV.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "CSV export",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/08-attendance-tracker/",
+  "image_path": "/assets/projects/attendance-tracker.webp",
+  "featured": false
+ },
+ {
+  "slug": "quiz-master",
+  "title": "Quiz Master",
+  "title_ar": "اختبارات تفاعلية",
+  "summary": "Timed multiple-choice quizzes with shuffling, instant scoring and answer review.",
+  "summary_ar": "اختبارات اختيار من متعدد بوقت محدد، مع خلط الأسئلة، وتصحيح فوري، ومراجعة الإجابات.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/09-quiz-master/",
+  "image_path": "/assets/projects/quiz-master.webp",
+  "featured": false
+ },
+ {
+  "slug": "lost-and-found",
+  "title": "Lost & Found",
+  "title_ar": "المفقودات",
+  "summary": "Campus lost-and-found board with filters, possible-match suggestions and return tracking.",
+  "summary_ar": "لوحة مفقودات للحرم الجامعي مع الفلاتر، واقتراح التطابقات المحتملة، وتتبّع الإرجاع.",
+  "category": "web-app",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/10-lost-and-found/",
+  "image_path": "/assets/projects/lost-and-found.webp",
+  "featured": false
+ },
+ {
+  "slug": "textbook-market",
+  "title": "Textbook Market",
+  "title_ar": "سوق الكتب الجامعية",
+  "summary": "Used-textbook marketplace with course filters, price sorting, saved items and WhatsApp contact.",
+  "summary_ar": "سوق للكتب الجامعية المستعملة مع فلترة حسب المساق، وترتيب بالسعر، وحفظ العناصر، والتواصل عبر واتساب.",
+  "category": "e-commerce",
+  "tech": [
+   "JavaScript",
+   "HTML/CSS",
+   "localStorage"
+  ],
+  "live_url": "https://eyadaldeek010.github.io/projects/11-textbook-market/",
+  "image_path": "/assets/projects/textbook-market.webp",
+  "featured": false
+ }
+]
