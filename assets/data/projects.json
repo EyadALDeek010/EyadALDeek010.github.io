@@ -29,7 +29,7 @@
    "localStorage",
    "HTML/CSS"
   ],
-  "live_url": "https://eyad64-web.github.io/signal-pos/",
+  "live_url": "https://eyadaldeek010.github.io/signal-pos/",
   "image_path": "/assets/projects/signal-pos.webp",
   "featured": true
  },
@@ -45,7 +45,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/02-course-hub/",
+  "live_url": "https://eyadaldeek010.github.io/projects/02-course-hub/",
   "image_path": "/assets/projects/course-hub.webp",
   "featured": true
  },
@@ -61,7 +61,7 @@
    "Drag & Drop API",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/03-study-planner/",
+  "live_url": "https://eyadaldeek010.github.io/projects/03-study-planner/",
   "image_path": "/assets/projects/study-planner.webp",
   "featured": true
  },
@@ -77,7 +77,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/04-campus-library/",
+  "live_url": "https://eyadaldeek010.github.io/projects/04-campus-library/",
   "image_path": "/assets/projects/campus-library.webp",
   "featured": false
  },
@@ -93,7 +93,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/05-campus-events/",
+  "live_url": "https://eyadaldeek010.github.io/projects/05-campus-events/",
   "image_path": "/assets/projects/campus-events.webp",
   "featured": false
  },
@@ -109,7 +109,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/06-gpa-calculator/",
+  "live_url": "https://eyadaldeek010.github.io/projects/06-gpa-calculator/",
   "image_path": "/assets/projects/gpa-calculator.webp",
   "featured": false
  },
@@ -125,7 +125,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/07-qa-board/",
+  "live_url": "https://eyadaldeek010.github.io/projects/07-qa-board/",
   "image_path": "/assets/projects/qa-board.webp",
   "featured": false
  },
@@ -141,7 +141,7 @@
    "CSV export",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/08-attendance-tracker/",
+  "live_url": "https://eyadaldeek010.github.io/projects/08-attendance-tracker/",
   "image_path": "/assets/projects/attendance-tracker.webp",
   "featured": false
  },
@@ -157,7 +157,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/09-quiz-master/",
+  "live_url": "https://eyadaldeek010.github.io/projects/09-quiz-master/",
   "image_path": "/assets/projects/quiz-master.webp",
   "featured": false
  },
@@ -173,7 +173,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/10-lost-and-found/",
+  "live_url": "https://eyadaldeek010.github.io/projects/10-lost-and-found/",
   "image_path": "/assets/projects/lost-and-found.webp",
   "featured": false
  },
@@ -189,7 +189,7 @@
    "HTML/CSS",
    "localStorage"
   ],
-  "live_url": "https://eyad64-web.github.io/projects/11-textbook-market/",
+  "live_url": "https://eyadaldeek010.github.io/projects/11-textbook-market/",
   "image_path": "/assets/projects/textbook-market.webp",
   "featured": false
  }

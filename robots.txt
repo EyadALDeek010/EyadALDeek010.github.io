@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin
-Sitemap: https://eyad64-web.github.io/sitemap.xml
+Sitemap: https://eyadaldeek010.github.io/sitemap.xml

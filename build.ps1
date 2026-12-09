@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 $site      = $PSScriptRoot
 $portfolio = 'D:\eyad-portfolio'
 $projects  = 'D:\Personal Projects'
-$base      = 'https://eyad64-web.github.io'
+$base      = 'https://eyadaldeek010.github.io'
 $utf8      = New-Object System.Text.UTF8Encoding($false)
 
 # Clean everything except git data and this script
